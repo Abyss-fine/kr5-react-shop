@@ -16,6 +16,14 @@ main {
     width: 100%;
 }
 
+.catalog-layout > .form-panel {
+    padding: 1.15rem;
+}
+
+.filter-form {
+    padding: 0;
+}
+
 .stock {
     color: var(--muted);
     margin-bottom: .75rem;
